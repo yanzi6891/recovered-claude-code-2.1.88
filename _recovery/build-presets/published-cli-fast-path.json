@@ -1,0 +1,21 @@
+{
+  "name": "published-cli-fast-path",
+  "description": "Subset of feature flags inferred from strings preserved in the published cli.js fast-path bundle for version 2.1.88.",
+  "enabledFeatures": [
+    "BG_SESSIONS",
+    "BRIDGE_MODE",
+    "BYOC_ENVIRONMENT_RUNNER",
+    "CHICAGO_MCP"
+  ],
+  "disabledFeaturesObserved": [
+    "DAEMON",
+    "DUMP_SYSTEM_PROMPT",
+    "SELF_HOSTED_RUNNER",
+    "TEMPLATES"
+  ],
+  "notes": [
+    "This preset only reflects CLI bootstrap fast-path observations from the shipped bundle.",
+    "Deeper application features may still require additional flags beyond this preset.",
+    "Use --features or RECOVERED_FEATURES to opt into more gates during local reconstruction."
+  ]
+}

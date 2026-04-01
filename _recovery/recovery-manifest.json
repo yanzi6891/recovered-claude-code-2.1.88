@@ -1,0 +1,18 @@
+{
+  "recoveredAt": "2026-03-31T09:48:15.172Z",
+  "outputRoot": "D:\\cc\\recovered-claude-code-2.1.88",
+  "bundleSourceMap": "D:\\cc\\package\\cli.js.map",
+  "totalSourcesInMap": 4756,
+  "totalFilesWritten": 4756,
+  "missingSourceContentEntries": 0,
+  "topLevelCounts": {
+    "node_modules": 2850,
+    "src": 1902,
+    "vendor": 4
+  },
+  "topLevelBytes": {
+    "node_modules": 16915042,
+    "src": 30382832,
+    "vendor": 12254
+  }
+}

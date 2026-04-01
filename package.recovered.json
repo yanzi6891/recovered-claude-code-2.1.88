@@ -1,0 +1,75 @@
+{
+  "name": "@anthropic-ai/claude-code",
+  "version": "2.1.88-recovered",
+  "private": true,
+  "type": "module",
+  "description": "Use Claude, Anthropic's AI assistant, right from your terminal. Claude can understand your codebase, edit files, run terminal commands, and handle entire workflows for you. [recovered project skeleton]",
+  "author": "Anthropic <support@anthropic.com>",
+  "license": "SEE LICENSE IN README.md",
+  "homepage": "https://github.com/anthropics/claude-code",
+  "bugs": {
+    "url": "https://github.com/anthropics/claude-code/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "bun",
+  "scripts": {
+    "build:cli": "bun run ./build.recovered.ts --target cli",
+    "build:mcp": "bun run ./build.recovered.ts --target mcp",
+    "build:recovered": "bun run ./build.recovered.ts --all",
+    "build:recovered:clean": "bun run ./build.recovered.ts --all --clean",
+    "build:recovered:no-preset": "bun run ./build.recovered.ts --all --no-preset",
+    "recovery:repair-node-modules": "node _recovery/repair-node-modules-resolution.mjs",
+    "recovery:metadata": "node _recovery/infer-project-metadata.mjs",
+    "recovery:manifest": "node _recovery/generate-recovered-manifest.mjs"
+  },
+  "optionalDependencies": {
+    "@img/sharp-darwin-arm64": "^0.34.2",
+    "@img/sharp-darwin-x64": "^0.34.2",
+    "@img/sharp-linux-arm": "^0.34.2",
+    "@img/sharp-linux-arm64": "^0.34.2",
+    "@img/sharp-linux-x64": "^0.34.2",
+    "@img/sharp-linuxmusl-arm64": "^0.34.2",
+    "@img/sharp-linuxmusl-x64": "^0.34.2",
+    "@img/sharp-win32-arm64": "^0.34.2",
+    "@img/sharp-win32-x64": "^0.34.2"
+  },
+  "x-recovery": {
+    "sourceBundleVersion": "2.1.88",
+    "tsconfig": "./tsconfig.json",
+    "projectProvenance": "./PROJECT_PROVENANCE.md",
+    "projectGuide": "./_recovery/PROJECT_GUIDE.md",
+    "buildabilityReport": "./_recovery/BUILDABILITY.md",
+    "buildReconstruction": "./_recovery/BUILD_RECONSTRUCTION.md",
+    "nodeModulesResolution": "./_recovery/NODE_MODULES_RESOLUTION.md",
+    "officialTagComparison": "./_recovery/OFFICIAL_TAG_COMPARISON.md",
+    "officialTagScaffoldManifest": "./_recovery/official-tag-scaffold-manifest.json",
+    "inferredDependencies": "./_recovery/inferred-dependencies.json",
+    "recoveredMacros": "./_recovery/recovered-macros.json",
+    "officialPublicRepoTag": {
+      "repo": "https://github.com/anthropics/claude-code",
+      "tag": "v2.1.88",
+      "commit": "2d5c1bab92971bbdaecdb1767481973215ee7f2d"
+    },
+    "notes": [
+      "This is not the original upstream package.json.",
+      "Exact dependency versions outside published optionalDependencies could not be recovered from the sourcemap alone.",
+      "Build-time macros (MACRO.*) and Bun feature flags are used throughout the source tree.",
+      "This recovered tree has been augmented with repo-level scaffolding from the public v2.1.88 tag where that scaffolding was absent from the published bundle."
+    ],
+    "candidateEntrypoints": [
+      "src/entrypoints/cli.tsx",
+      "src/main.tsx",
+      "src/entrypoints/init.ts",
+      "src/entrypoints/mcp.ts"
+    ]
+  },
+  "x-inferredDependenciesSummary": {
+    "runtimeBundledCount": 90,
+    "runtimeUnbundledCount": 1,
+    "typeOnlyUnbundledCount": 4,
+    "nativeOptionalCount": 6,
+    "suspiciousCount": 21
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "recoveredAt": "2026-03-31T10:11:46.361Z",
+  "source": "Recovered from published package metadata and inlined values observed in _recovery/cli.js.",
+  "values": {
+    "VERSION": "2.1.88",
+    "PACKAGE_URL": "@anthropic-ai/claude-code",
+    "README_URL": "https://code.claude.com/docs/en/overview",
+    "ISSUES_EXPLAINER": "report the issue at https://github.com/anthropics/claude-code/issues",
+    "FEEDBACK_CHANNEL": "https://github.com/anthropics/claude-code/issues",
+    "BUILD_TIME": "2026-03-30T21:59:52Z",
+    "VERSION_CHANGELOG": null,
+    "NATIVE_PACKAGE_URL": null
+  },
+  "confidence": {
+    "VERSION": "high",
+    "PACKAGE_URL": "high",
+    "README_URL": "high",
+    "ISSUES_EXPLAINER": "high",
+    "FEEDBACK_CHANNEL": "high",
+    "BUILD_TIME": "high",
+    "VERSION_CHANGELOG": "unknown",
+    "NATIVE_PACKAGE_URL": "unknown"
+  },
+  "notes": [
+    "VERSION and PACKAGE_URL align with the published package metadata.",
+    "README_URL, ISSUES_EXPLAINER, FEEDBACK_CHANNEL, and BUILD_TIME were observed as inlined values in the bundled cli.js.",
+    "VERSION_CHANGELOG appears to be supplied only for certain builds (for example internal builds) and is not recoverable here.",
+    "NATIVE_PACKAGE_URL is referenced by the source but no authoritative public value was embedded in the recovered bundle."
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "generatedAt": "2026-03-31T10:11:46.360Z",
+  "source": {
+    "metadata": "D:\\cc\\recovered-claude-code-2.1.88\\_recovery\\project-metadata.json",
+    "publishedPackage": "D:\\cc\\recovered-claude-code-2.1.88\\package.json"
+  },
+  "runtimeBundled": [
+    {
+      "name": "react",
+      "importSites": 1151,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/sdk",
+      "importSites": 135,
+      "bundledSourceFiles": 51,
+      "notes": []
+    },
+    {
+      "name": "zod",
+      "importSites": 128,
+      "bundledSourceFiles": 77,
+      "notes": []
+    },
+    {
+      "name": "lodash-es",
+      "importSites": 124,
+      "bundledSourceFiles": 226,
+      "notes": []
+    },
+    {
+      "name": "figures",
+      "importSites": 89,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "axios",
+      "importSites": 62,
+      "bundledSourceFiles": 56,
+      "notes": []
+    },
+    {
+      "name": "chalk",
+      "importSites": 47,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "@modelcontextprotocol/sdk",
+      "importSites": 44,
+      "bundledSourceFiles": 21,
+      "notes": []
+    },
+    {
+      "name": "diff",
+      "importSites": 19,
+      "bundledSourceFiles": 7,
+      "notes": []
+    },
+    {
+      "name": "execa",
+      "importSites": 16,
+      "bundledSourceFiles": 9,
+      "notes": []
+    },
+    {
+      "name": "usehooks-ts",
+      "importSites": 14,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "strip-ansi",
+      "importSites": 12,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "@ant/computer-use-mcp",
+      "importSites": 10,
+      "bundledSourceFiles": 10,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/api",
+      "importSites": 10,
+      "bundledSourceFiles": 47,
+      "notes": []
+    },
+    {
+      "name": "semver",
+      "importSites": 8,
+      "bundledSourceFiles": 45,
+      "notes": []
+    },
+    {
+      "name": "ws",
+      "importSites": 8,
+      "bundledSourceFiles": 14,
+      "notes": []
+    },
+    {
+      "name": "chokidar",
+      "importSites": 6,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "undici",
+      "importSites": 6,
+      "bundledSourceFiles": 96,
+      "notes": []
+    },
+    {
+      "name": "@alcalzone/ansi-tokenize",
+      "importSites": 5,
+      "bundledSourceFiles": 7,
+      "notes": []
+    },
+    {
+      "name": "highlight.js",
+      "importSites": 5,
+      "bundledSourceFiles": 193,
+      "notes": []
+    },
+    {
+      "name": "ignore",
+      "importSites": 5,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "lru-cache",
+      "importSites": 5,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "marked",
+      "importSites": 5,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "qrcode",
+      "importSites": 5,
+      "bundledSourceFiles": 34,
+      "notes": []
+    },
+    {
+      "name": "react-reconciler",
+      "importSites": 5,
+      "bundledSourceFiles": 3,
+      "notes": []
+    },
+    {
+      "name": "@ant/claude-for-chrome-mcp",
+      "importSites": 4,
+      "bundledSourceFiles": 8,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/mcpb",
+      "importSites": 4,
+      "bundledSourceFiles": 11,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/sdk-logs",
+      "importSites": 4,
+      "bundledSourceFiles": 15,
+      "notes": []
+    },
+    {
+      "name": "@aws-sdk/client-bedrock",
+      "importSites": 3,
+      "bundledSourceFiles": 14,
+      "notes": []
+    },
+    {
+      "name": "@aws-sdk/client-bedrock-runtime",
+      "importSites": 3,
+      "bundledSourceFiles": 16,
+      "notes": []
+    },
+    {
+      "name": "@commander-js/extra-typings",
+      "importSites": 3,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/api-logs",
+      "importSites": 3,
+      "bundledSourceFiles": 11,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/sdk-metrics",
+      "importSites": 3,
+      "bundledSourceFiles": 49,
+      "notes": []
+    },
+    {
+      "name": "@smithy/node-http-handler",
+      "importSites": 3,
+      "bundledSourceFiles": 5,
+      "notes": []
+    },
+    {
+      "name": "cli-highlight",
+      "importSites": 3,
+      "bundledSourceFiles": 7,
+      "notes": []
+    },
+    {
+      "name": "fuse.js",
+      "importSites": 3,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "google-auth-library",
+      "importSites": 3,
+      "bundledSourceFiles": 35,
+      "notes": []
+    },
+    {
+      "name": "proper-lockfile",
+      "importSites": 3,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "shell-quote",
+      "importSites": 3,
+      "bundledSourceFiles": 3,
+      "notes": []
+    },
+    {
+      "name": "@ant/computer-use-input",
+      "importSites": 2,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "@ant/computer-use-swift",
+      "importSites": 2,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/sandbox-runtime",
+      "importSites": 2,
+      "bundledSourceFiles": 14,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/core",
+      "importSites": 2,
+      "bundledSourceFiles": 33,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-logs-otlp-http",
+      "importSites": 2,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-trace-otlp-http",
+      "importSites": 2,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/resources",
+      "importSites": 2,
+      "bundledSourceFiles": 25,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/sdk-trace-base",
+      "importSites": 2,
+      "bundledSourceFiles": 22,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/semantic-conventions",
+      "importSites": 2,
+      "bundledSourceFiles": 9,
+      "notes": []
+    },
+    {
+      "name": "@smithy/core",
+      "importSites": 2,
+      "bundledSourceFiles": 13,
+      "notes": []
+    },
+    {
+      "name": "fflate",
+      "importSites": 2,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "https-proxy-agent",
+      "importSites": 2,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "p-map",
+      "importSites": 2,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "signal-exit",
+      "importSites": 2,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "turndown",
+      "importSites": 2,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "xss",
+      "importSites": 2,
+      "bundledSourceFiles": 5,
+      "notes": []
+    },
+    {
+      "name": "yaml",
+      "importSites": 2,
+      "bundledSourceFiles": 72,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/bedrock-sdk",
+      "importSites": 1,
+      "bundledSourceFiles": 12,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/foundry-sdk",
+      "importSites": 1,
+      "bundledSourceFiles": 9,
+      "notes": []
+    },
+    {
+      "name": "@anthropic-ai/vertex-sdk",
+      "importSites": 1,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "@aws-sdk/client-sts",
+      "importSites": 1,
+      "bundledSourceFiles": 18,
+      "notes": []
+    },
+    {
+      "name": "@aws-sdk/credential-provider-node",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "@aws-sdk/credential-providers",
+      "importSites": 1,
+      "bundledSourceFiles": 17,
+      "notes": []
+    },
+    {
+      "name": "@azure/identity",
+      "importSites": 1,
+      "bundledSourceFiles": 41,
+      "notes": []
+    },
+    {
+      "name": "@growthbook/growthbook",
+      "importSites": 1,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-logs-otlp-grpc",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-logs-otlp-proto",
+      "importSites": 1,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-metrics-otlp-grpc",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-metrics-otlp-http",
+      "importSites": 1,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-metrics-otlp-proto",
+      "importSites": 1,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-prometheus",
+      "importSites": 1,
+      "bundledSourceFiles": 3,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-trace-otlp-grpc",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "@opentelemetry/exporter-trace-otlp-proto",
+      "importSites": 1,
+      "bundledSourceFiles": 4,
+      "notes": []
+    },
+    {
+      "name": "ajv",
+      "importSites": 1,
+      "bundledSourceFiles": 61,
+      "notes": []
+    },
+    {
+      "name": "asciichart",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "auto-bind",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "bidi-js",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "cli-boxes",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "code-excerpt",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "emoji-regex",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "env-paths",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "get-east-asian-width",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "indent-string",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "jsonc-parser",
+      "importSites": 1,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "picomatch",
+      "importSites": 1,
+      "bundledSourceFiles": 6,
+      "notes": []
+    },
+    {
+      "name": "plist",
+      "importSites": 1,
+      "bundledSourceFiles": 3,
+      "notes": []
+    },
+    {
+      "name": "stack-utils",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "supports-hyperlinks",
+      "importSites": 1,
+      "bundledSourceFiles": 2,
+      "notes": []
+    },
+    {
+      "name": "tree-kill",
+      "importSites": 1,
+      "bundledSourceFiles": 1,
+      "notes": []
+    },
+    {
+      "name": "vscode-jsonrpc",
+      "importSites": 1,
+      "bundledSourceFiles": 16,
+      "notes": []
+    },
+    {
+      "name": "wrap-ansi",
+      "importSites": 1,
+      "bundledSourceFiles": 3,
+      "notes": []
+    }
+  ],
+  "runtimeUnbundled": [
+    {
+      "name": "cacache",
+      "importSites": 1,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Referenced by recovered source but not embedded in restored node_modules."
+      ]
+    }
+  ],
+  "typeOnlyUnbundled": [
+    {
+      "name": "@anthropic-ai/claude-agent-sdk",
+      "importSites": 1,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Observed only as type imports in recovered source."
+      ]
+    },
+    {
+      "name": "type-fest",
+      "importSites": 4,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Observed only as type imports in recovered source."
+      ]
+    },
+    {
+      "name": "vscode-languageserver-protocol",
+      "importSites": 3,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Observed only as type imports in recovered source."
+      ]
+    },
+    {
+      "name": "vscode-languageserver-types",
+      "importSites": 2,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Observed only as type imports in recovered source."
+      ]
+    }
+  ],
+  "nativeOptional": [
+    {
+      "name": "audio-capture-napi",
+      "importSites": 2,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    },
+    {
+      "name": "color-diff-napi",
+      "importSites": 1,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    },
+    {
+      "name": "image-processor-napi",
+      "importSites": 3,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    },
+    {
+      "name": "modifiers-napi",
+      "importSites": 2,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    },
+    {
+      "name": "sharp",
+      "importSites": 3,
+      "bundledSourceFiles": 33,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    },
+    {
+      "name": "url-handler-napi",
+      "importSites": 1,
+      "bundledSourceFiles": 0,
+      "notes": [
+        "Native or platform-specific runtime dependency."
+      ]
+    }
+  ],
+  "suspiciousOrUnconfirmed": [
+    {
+      "name": "OC & Bulk Overages copy",
+      "importSites": 2,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "-A20",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "3P, login not applicable",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "audio-capture.node",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "backup dir missing",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "Bash(git *)",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "Bash(prefix:*)",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "CCR v2",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "classifier couldn",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "claude setup-token",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "echo foo 2",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "fallback hit the bounded timeout",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "github.com",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "Jump to bottom",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "never ran",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "npm",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "npm run test:*",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "speech not detected",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "stream",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "trim\n    ",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    },
+    {
+      "name": "user",
+      "importSites": 1,
+      "reason": "Likely false positive from prompt/comment/example text, or a dependency not embedded in the bundle."
+    }
+  ]
+}

@@ -1,0 +1,1735 @@
+{
+  "before": {
+    "totalSpecifiers": 172,
+    "resolvedCount": 166,
+    "unresolvedCount": 6,
+    "resolvedViaAmbientModules": 0,
+    "resolved": [
+      {
+        "specifier": "@alcalzone/ansi-tokenize",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@alcalzone/ansi-tokenize/build/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/claude-for-chrome-mcp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/claude-for-chrome-mcp/src/index.ts",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-input",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-input/js/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/src/index.ts",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp/sentinelApps",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/sentinelApps/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp/types",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/types/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-swift",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-swift/js/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/bedrock-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/bedrock-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/foundry-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/foundry-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/mcpb",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/mcpb/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sandbox-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sandbox-runtime/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/error",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/error/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/beta/messages.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/beta/messages.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/beta/messages/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/beta/messages/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/index.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/streaming.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/streaming.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/vertex-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/vertex-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-bedrock",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-bedrock/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-bedrock-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-bedrock-runtime/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-sts",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-sts/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/credential-provider-node",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/credential-provider-node/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/credential-providers",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/credential-providers/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@azure/identity",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@azure/identity/dist/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@commander-js/extra-typings",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@commander-js/extra-typings/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@growthbook/growthbook",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@growthbook/growthbook/dist/esm/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/auth.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/auth.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/index.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/sse.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/sse.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/stdio.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/stdio.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/streamableHttp.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/streamableHttp.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/auth/errors.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/auth/errors.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/index.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/stdio.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/stdio.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/shared/auth.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/shared/auth.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/shared/transport.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/shared/transport.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/types.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/types.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/api",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/api/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/api-logs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/api-logs/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/core",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/core/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-prometheus",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-prometheus/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/resources",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/resources/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-logs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-logs/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-metrics",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-metrics/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-trace-base",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-trace-base/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/semantic-conventions",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/semantic-conventions/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@smithy/core",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@smithy/core/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@smithy/node-http-handler",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@smithy/node-http-handler/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ajv",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ajv/dist/ajv.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "asciichart",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/asciichart/asciichart.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "async_hooks",
+        "resolved": "async_hooks",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "audio-capture-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/audio-capture-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "auto-bind",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/auto-bind/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "axios",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/axios/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "bidi-js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/bidi-js/dist/bidi.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "buffer",
+        "resolved": "buffer",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "chalk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/chalk/source/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "child_process",
+        "resolved": "child_process",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "chokidar",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/chokidar/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "cli-boxes",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cli-boxes/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "cli-highlight",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cli-highlight/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "code-excerpt",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/code-excerpt/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "crypto",
+        "resolved": "crypto",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "diff",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/diff/libesm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "dns",
+        "resolved": "dns",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "emoji-regex",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/emoji-regex/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "env-paths",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/env-paths/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "events",
+        "resolved": "events",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "execa",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/execa/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fflate",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/fflate/esm/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "figures",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/figures/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fs",
+        "resolved": "fs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fs/promises",
+        "resolved": "fs/promises",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fuse.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/fuse.js/dist/fuse.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "get-east-asian-width",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/get-east-asian-width/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "google-auth-library",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/google-auth-library/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "highlight.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/highlight.js/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "http",
+        "resolved": "http",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "https",
+        "resolved": "https",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "https-proxy-agent",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/https-proxy-agent/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ignore",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ignore/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "image-processor-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/image-processor-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "indent-string",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/indent-string/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "inspector",
+        "resolved": "inspector",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "jsonc-parser/lib/esm/main.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/jsonc-parser/lib/esm/main.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/lodash.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/capitalize.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/capitalize.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isEqual.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isEqual.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isPlainObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isPlainObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/last.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/last.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/mapValues.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/mapValues.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/memoize.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/memoize.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/mergeWith.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/mergeWith.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/noop.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/noop.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/omit.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/omit.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/partition.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/partition.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/pickBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/pickBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/reject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/reject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/sample.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/sample.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/setWith.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/setWith.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/sumBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/sumBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/throttle.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/throttle.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/uniqBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/uniqBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/zipObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/zipObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lru-cache",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lru-cache/dist/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "marked",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/marked/lib/marked.esm.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "modifiers-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/modifiers-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "net",
+        "resolved": "net",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "os",
+        "resolved": "os",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "p-map",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/p-map/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path",
+        "resolved": "path",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path/posix",
+        "resolved": "path/posix",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path/win32",
+        "resolved": "path/win32",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "perf_hooks",
+        "resolved": "perf_hooks",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "picomatch",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/picomatch/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "plist",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/plist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "process",
+        "resolved": "process",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "proper-lockfile",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/proper-lockfile/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "qrcode",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/qrcode/lib/server.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react/cjs/react.production.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react-reconciler",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react-reconciler/cjs/react-reconciler.production.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react-reconciler/constants.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react-reconciler/constants.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react/compiler-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react/compiler-runtime/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "readline",
+        "resolved": "readline",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "semver",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/semver/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "sharp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/sharp/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "shell-quote",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/shell-quote/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "signal-exit",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/signal-exit/dist/mjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stack-utils",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/stack-utils/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stream",
+        "resolved": "stream",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stream/promises",
+        "resolved": "stream/promises",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "strip-ansi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/strip-ansi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "supports-hyperlinks",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/supports-hyperlinks/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tls",
+        "resolved": "tls",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tree-kill",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/tree-kill/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tty",
+        "resolved": "tty",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "turndown",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/turndown/lib/turndown.cjs.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "undici",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/undici/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "url",
+        "resolved": "url",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "url-handler-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/url-handler-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "usehooks-ts",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/usehooks-ts/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "util",
+        "resolved": "util",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "v8",
+        "resolved": "v8",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "vm",
+        "resolved": "vm",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "vscode-jsonrpc/node.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/vscode-jsonrpc/node.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "wrap-ansi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/wrap-ansi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ws",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ws/wrapper.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "xss",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/xss/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "yaml",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/yaml/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zlib",
+        "resolved": "zlib",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zod",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/zod/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zod/v4",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/zod/v4/index.js",
+        "via": "node_modules"
+      }
+    ],
+    "unresolved": [
+      {
+        "specifier": "@anthropic-ai/claude-agent-sdk",
+        "error": "MODULE_NOT_FOUND"
+      },
+      {
+        "specifier": "cacache",
+        "error": "MODULE_NOT_FOUND"
+      },
+      {
+        "specifier": "color-diff-napi",
+        "error": "MODULE_NOT_FOUND"
+      },
+      {
+        "specifier": "type-fest",
+        "error": "MODULE_NOT_FOUND"
+      },
+      {
+        "specifier": "vscode-languageserver-protocol",
+        "error": "MODULE_NOT_FOUND"
+      },
+      {
+        "specifier": "vscode-languageserver-types",
+        "error": "MODULE_NOT_FOUND"
+      }
+    ]
+  },
+  "after": {
+    "totalSpecifiers": 172,
+    "resolvedCount": 172,
+    "unresolvedCount": 0,
+    "resolvedViaAmbientModules": 4,
+    "resolved": [
+      {
+        "specifier": "@alcalzone/ansi-tokenize",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@alcalzone/ansi-tokenize/build/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/claude-for-chrome-mcp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/claude-for-chrome-mcp/src/index.ts",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-input",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-input/js/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/src/index.ts",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp/sentinelApps",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/sentinelApps/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-mcp/types",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-mcp/types/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@ant/computer-use-swift",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@ant/computer-use-swift/js/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/bedrock-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/bedrock-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/claude-agent-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts",
+        "via": "ambient-module"
+      },
+      {
+        "specifier": "@anthropic-ai/foundry-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/foundry-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/mcpb",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/mcpb/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sandbox-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sandbox-runtime/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/error",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/error/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/beta/messages.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/beta/messages.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/beta/messages/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/beta/messages/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/index.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/resources/messages/messages.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/resources/messages/messages.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/sdk/streaming.mjs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/sdk/streaming.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@anthropic-ai/vertex-sdk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@anthropic-ai/vertex-sdk/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-bedrock",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-bedrock/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-bedrock-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-bedrock-runtime/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/client-sts",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/client-sts/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/credential-provider-node",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/credential-provider-node/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@aws-sdk/credential-providers",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@aws-sdk/credential-providers/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@azure/identity",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@azure/identity/dist/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@commander-js/extra-typings",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@commander-js/extra-typings/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@growthbook/growthbook",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@growthbook/growthbook/dist/esm/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/auth.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/auth.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/index.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/sse.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/sse.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/stdio.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/stdio.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/client/streamableHttp.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/client/streamableHttp.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/auth/errors.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/auth/errors.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/index.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/server/stdio.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/server/stdio.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/shared/auth.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/shared/auth.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/shared/transport.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/shared/transport.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@modelcontextprotocol/sdk/types.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@modelcontextprotocol/sdk/types.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/api",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/api/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/api-logs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/api-logs/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/core",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/core/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-logs-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-logs-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-metrics-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-metrics-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-prometheus",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-prometheus/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-grpc",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-grpc/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-http",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-http/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/exporter-trace-otlp-proto",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/exporter-trace-otlp-proto/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/resources",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/resources/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-logs",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-logs/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-metrics",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-metrics/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/sdk-trace-base",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/sdk-trace-base/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@opentelemetry/semantic-conventions",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@opentelemetry/semantic-conventions/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@smithy/core",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@smithy/core/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "@smithy/node-http-handler",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/@smithy/node-http-handler/dist-cjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ajv",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ajv/dist/ajv.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "asciichart",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/asciichart/asciichart.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "async_hooks",
+        "resolved": "async_hooks",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "audio-capture-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/audio-capture-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "auto-bind",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/auto-bind/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "axios",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/axios/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "bidi-js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/bidi-js/dist/bidi.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "buffer",
+        "resolved": "buffer",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "cacache",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cacache/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "chalk",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/chalk/source/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "child_process",
+        "resolved": "child_process",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "chokidar",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/chokidar/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "cli-boxes",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cli-boxes/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "cli-highlight",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cli-highlight/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "code-excerpt",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/code-excerpt/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "color-diff-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/color-diff-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "crypto",
+        "resolved": "crypto",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "diff",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/diff/libesm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "dns",
+        "resolved": "dns",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "emoji-regex",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/emoji-regex/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "env-paths",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/env-paths/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "events",
+        "resolved": "events",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "execa",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/execa/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fflate",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/fflate/esm/index.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "figures",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/figures/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fs",
+        "resolved": "fs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fs/promises",
+        "resolved": "fs/promises",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "fuse.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/fuse.js/dist/fuse.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "get-east-asian-width",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/get-east-asian-width/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "google-auth-library",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/google-auth-library/build/src/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "highlight.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/highlight.js/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "http",
+        "resolved": "http",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "https",
+        "resolved": "https",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "https-proxy-agent",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/https-proxy-agent/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ignore",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ignore/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "image-processor-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/image-processor-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "indent-string",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/indent-string/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "inspector",
+        "resolved": "inspector",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "jsonc-parser/lib/esm/main.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/jsonc-parser/lib/esm/main.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/lodash.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/capitalize.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/capitalize.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isEqual.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isEqual.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/isPlainObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/isPlainObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/last.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/last.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/mapValues.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/mapValues.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/memoize.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/memoize.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/mergeWith.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/mergeWith.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/noop.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/noop.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/omit.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/omit.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/partition.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/partition.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/pickBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/pickBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/reject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/reject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/sample.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/sample.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/setWith.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/setWith.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/sumBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/sumBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/throttle.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/throttle.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/uniqBy.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/uniqBy.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lodash-es/zipObject.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lodash-es/zipObject.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "lru-cache",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/lru-cache/dist/esm/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "marked",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/marked/lib/marked.esm.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "modifiers-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/modifiers-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "net",
+        "resolved": "net",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "os",
+        "resolved": "os",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "p-map",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/p-map/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path",
+        "resolved": "path",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path/posix",
+        "resolved": "path/posix",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "path/win32",
+        "resolved": "path/win32",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "perf_hooks",
+        "resolved": "perf_hooks",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "picomatch",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/picomatch/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "plist",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/plist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "process",
+        "resolved": "process",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "proper-lockfile",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/proper-lockfile/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "qrcode",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/qrcode/lib/server.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react/cjs/react.production.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react-reconciler",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react-reconciler/cjs/react-reconciler.production.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react-reconciler/constants.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react-reconciler/constants.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "react/compiler-runtime",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/react/compiler-runtime/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "readline",
+        "resolved": "readline",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "semver",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/semver/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "sharp",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/sharp/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "shell-quote",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/shell-quote/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "signal-exit",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/signal-exit/dist/mjs/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stack-utils",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/stack-utils/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stream",
+        "resolved": "stream",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "stream/promises",
+        "resolved": "stream/promises",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "strip-ansi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/strip-ansi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "supports-hyperlinks",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/supports-hyperlinks/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tls",
+        "resolved": "tls",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tree-kill",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/tree-kill/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "tty",
+        "resolved": "tty",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "turndown",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/turndown/lib/turndown.cjs.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "type-fest",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts",
+        "via": "ambient-module"
+      },
+      {
+        "specifier": "undici",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/undici/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "url",
+        "resolved": "url",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "url-handler-napi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/url-handler-napi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "usehooks-ts",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/usehooks-ts/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "util",
+        "resolved": "util",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "v8",
+        "resolved": "v8",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "vm",
+        "resolved": "vm",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "vscode-jsonrpc/node.js",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/vscode-jsonrpc/node.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "vscode-languageserver-protocol",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts",
+        "via": "ambient-module"
+      },
+      {
+        "specifier": "vscode-languageserver-types",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts",
+        "via": "ambient-module"
+      },
+      {
+        "specifier": "wrap-ansi",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/wrap-ansi/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "ws",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/ws/wrapper.mjs",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "xss",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/xss/lib/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "yaml",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/yaml/dist/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zlib",
+        "resolved": "zlib",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zod",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/zod/index.js",
+        "via": "node_modules"
+      },
+      {
+        "specifier": "zod/v4",
+        "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/zod/v4/index.js",
+        "via": "node_modules"
+      }
+    ],
+    "unresolved": []
+  }
+}

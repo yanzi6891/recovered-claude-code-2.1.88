@@ -1,0 +1,112 @@
+{
+  "verifiedOfficialTag": {
+    "repo": "https://github.com/anthropics/claude-code",
+    "tag": "v2.1.88",
+    "commit": "2d5c1bab92971bbdaecdb1767481973215ee7f2d",
+    "commitDate": "2026-03-30T23:53:01Z",
+    "subject": "chore: Update CHANGELOG.md"
+  },
+  "importedFromOfficialTag": [
+    {
+      "path": ".claude",
+      "type": "directory",
+      "dirs": 1,
+      "files": 3
+    },
+    {
+      "path": ".claude-plugin",
+      "type": "directory",
+      "dirs": 0,
+      "files": 1
+    },
+    {
+      "path": ".devcontainer",
+      "type": "directory",
+      "dirs": 0,
+      "files": 3
+    },
+    {
+      "path": ".github",
+      "type": "directory",
+      "dirs": 2,
+      "files": 17
+    },
+    {
+      "path": ".vscode",
+      "type": "directory",
+      "dirs": 0,
+      "files": 1
+    },
+    {
+      "path": "examples",
+      "type": "directory",
+      "dirs": 2,
+      "files": 5
+    },
+    {
+      "path": "plugins",
+      "type": "directory",
+      "dirs": 81,
+      "files": 138
+    },
+    {
+      "path": "Script",
+      "type": "directory",
+      "dirs": 0,
+      "files": 1
+    },
+    {
+      "path": "scripts",
+      "type": "directory",
+      "dirs": 0,
+      "files": 8
+    },
+    {
+      "path": ".gitattributes",
+      "type": "file",
+      "bytes": 35
+    },
+    {
+      "path": ".gitignore",
+      "type": "file",
+      "bytes": 11
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "file",
+      "bytes": 189314
+    },
+    {
+      "path": "SECURITY.md",
+      "type": "file",
+      "bytes": 693
+    },
+    {
+      "path": "demo.gif",
+      "type": "file",
+      "bytes": 11002760
+    }
+  ],
+  "retainedFromPublishedPackage": [
+    "README.md",
+    "LICENSE.md",
+    "package.json",
+    "bun.lock",
+    "sdk-tools.d.ts",
+    "src/",
+    "vendor/",
+    "node_modules/",
+    "_recovery/",
+    "types/",
+    "tsconfig.json"
+  ],
+  "missingFromOfficialTag": [
+    "src/",
+    "package.json",
+    "bun.lock"
+  ],
+  "notes": [
+    "The public v2.1.88 tag adds repository-level scaffolding and plugin assets but not the CLI application source tree.",
+    "The recovered CLI source remains sourced from the published npm package sourcemap."
+  ]
+}

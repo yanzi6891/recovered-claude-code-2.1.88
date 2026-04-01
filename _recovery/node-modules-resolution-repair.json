@@ -1,0 +1,176 @@
+{
+  "generatedAt": "2026-03-31T14:23:47.976Z",
+  "before": {
+    "totalSpecifiers": 172,
+    "resolvedCount": 166,
+    "unresolvedCount": 6
+  },
+  "after": {
+    "totalSpecifiers": 172,
+    "resolvedCount": 172,
+    "unresolvedCount": 0,
+    "resolvedViaAmbientModules": 4
+  },
+  "ambientTypeStubs": [
+    {
+      "specifier": "react/jsx-runtime",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-env.d.ts"
+    },
+    {
+      "specifier": "react/jsx-dev-runtime",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-env.d.ts"
+    },
+    {
+      "specifier": "async_hooks",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "buffer",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "child_process",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "crypto",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "dns",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "events",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "fs",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "fs/promises",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "http",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "https",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "module",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "net",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "os",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "path",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "path/posix",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "path/win32",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "perf_hooks",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "process",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "readline",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "stream",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "tls",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "tty",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "url",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "util",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "v8",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "zlib",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-node-builtins.d.ts"
+    },
+    {
+      "specifier": "@anthropic-ai/claude-agent-sdk",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    },
+    {
+      "specifier": "cacache",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    },
+    {
+      "specifier": "color-diff-napi",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    },
+    {
+      "specifier": "type-fest",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    },
+    {
+      "specifier": "vscode-languageserver-types",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    },
+    {
+      "specifier": "vscode-languageserver-protocol",
+      "resolved": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/types/recovery-third-party.d.ts"
+    }
+  ],
+  "generated": [
+    {
+      "specifier": "cacache",
+      "kind": "package-root-wrapper",
+      "packageName": "cacache",
+      "packageJson": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cacache/package.json",
+      "packageJsonChanged": true,
+      "wrapper": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/cacache/index.js",
+      "wrapperChanged": true,
+      "target": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/src/compat/cacache/index.js",
+      "targetKind": "esm"
+    },
+    {
+      "specifier": "color-diff-napi",
+      "kind": "package-root-wrapper",
+      "packageName": "color-diff-napi",
+      "packageJson": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/color-diff-napi/package.json",
+      "packageJsonChanged": true,
+      "wrapper": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/node_modules/color-diff-napi/index.js",
+      "wrapperChanged": true,
+      "target": "D:/anthropic-ai-claude-code/recovered-claude-code-2.1.88/src/native-ts/color-diff/index.ts",
+      "targetKind": "esm"
+    }
+  ]
+}
